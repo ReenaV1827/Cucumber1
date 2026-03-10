@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\Users\HP\eclipse-workspace\Techqflow\src\test\java\DataDriven\ReadingExcel.java"/>
 			<item value="C:\Users\HP\eclipse-workspace\SwagLabsCucumber\src\test\java\StepDefinitions\Steps.java"/>
 			<item value="C:\Users\HP\eclipse-workspace\Automation\src\OOPS\PaymentWithPolymorphism.java"/>
 		</list>
@@ -45,21 +46,23 @@
 	</section>
 	<section name="MavenProjectWizardArtifactPage">
 		<list key="groupId">
+			<item value="SwagLabsTestNG"/>
+			<item value="Cucumber1"/>
+			<item value="Cucumber"/>
 			<item value="EcommerceBasic"/>
 			<item value="SwagLabsCucumber"/>
 			<item value="MultipleSession"/>
-			<item value="Cucumber"/>
-			<item value="SwagLabsTestNG"/>
 			<item value="Techqflow"/>
 		</list>
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="SwagLabsTestNG"/>
+			<item value="Cucumber1"/>
+			<item value="Cucumber"/>
 			<item value="EcommerceBasic"/>
 			<item value="SwagLabsCucumber"/>
 			<item value="MultipleSession"/>
-			<item value="Cucumber"/>
-			<item value="SwagLabsTestNG"/>
 			<item value="Techqflow"/>
 		</list>
 		<list key="projectNameTemplate">
